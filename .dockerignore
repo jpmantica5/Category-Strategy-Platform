@@ -1,0 +1,32 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Build output
+.next
+out
+
+# Development
+.git
+.gitignore
+.env*.local
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IDE and OS
+.idea
+.vscode
+*.swp
+.DS_Store
+Thumbs.db
+
+# Testing and docs
+coverage
+.nyc_output
+*.md
+!README.md
+
+# Misc
+Dockerfile*
+.dockerignore
